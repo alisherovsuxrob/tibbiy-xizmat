@@ -33,3 +33,17 @@ a {
   color: #00856f;
   background-color: transparent;
 }
+/* Hero section styles */
+.hero__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.hero__subtitle {
+  color: #00856f;
+  text-transform: uppercase;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 8%;
+  line-height: 150%;
+}
